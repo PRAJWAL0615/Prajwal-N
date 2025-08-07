@@ -1,2 +1,2 @@
-# Prajwal-N
-Information science undergraduate
+C progrramming
+
